@@ -1,18 +1,24 @@
 :root {
-  color-scheme: light;
   --md-ref-typeface-brand: 'Google Sans', sans-serif;
   --md-ref-typeface-plain: 'Google Sans', sans-serif;
-
-  --md-sys-color-primary: #87ABFF;
-  --md-sys-color-surface: rgb(250 248 255);
-  --md-sys-color-on-surface: rgb(26 27 32);
-  --md-sys-color-on-surface-variant: rgb(68 70 79);
 
   --md-sys-typescale-body-large-font: 'Google Sans', sans-serif;
   --md-icon-font: 'Material Symbols Rounded';
 
   --motion-emphasized: cubic-bezier(0.2, 0, 0, 1);
   --motion-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root.light,
+:root.light-medium-contrast,
+:root.light-high-contrast {
+  color-scheme: light;
+}
+
+:root.dark,
+:root.dark-medium-contrast,
+:root.dark-high-contrast {
+  color-scheme: dark;
 }
 
 * {
