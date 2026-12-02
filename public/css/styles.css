@@ -4,9 +4,9 @@
   --md-ref-typeface-plain: 'Google Sans', sans-serif;
 
   --md-sys-color-primary: #87ABFF;
-  --md-sys-color-surface: #fef7ff;
-  --md-sys-color-on-surface: #1d1b20;
-  --md-sys-color-on-surface-variant: #49454f;
+  --md-sys-color-surface: rgb(250 248 255);
+  --md-sys-color-on-surface: rgb(26 27 32);
+  --md-sys-color-on-surface-variant: rgb(68 70 79);
 
   --md-sys-typescale-body-large-font: 'Google Sans', sans-serif;
   --md-icon-font: 'Material Symbols Rounded';
